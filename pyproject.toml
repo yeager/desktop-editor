@@ -38,3 +38,7 @@ Issues = "https://github.com/yeager/desktop-editor/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/desktop-editor.svg", "data/icons/se.danielnylander.desktop-editor.svg"]
+"share/applications" = ["data/se.danielnylander.desktop-editor.desktop"]
